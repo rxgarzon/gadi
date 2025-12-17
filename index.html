@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GADI A.C. | Grupo Activo Down Independiente</title>
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#1f2937;
+      --muted:#6b7280;
+      --primary:#5a3fa3;
+      --soft:#f4f3fb;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+    }
+
+    nav{
+      position:fixed;
+      top:0;left:0;right:0;
+      height:64px;
+      background:rgba(255,255,255,.85);
+      backdrop-filter:blur(10px);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 28px;
+      z-index:50;
+      border-bottom:1px solid rgba(0,0,0,.05);
+    }
+    nav .logo{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      font-weight:700;
+      color:var(--primary);
+      letter-spacing:.5px;
+    }
+    nav .logo img{
+      width:42px;
+      height:42px;
+      border-radius:50%;
+      object-fit:cover;
+      box-shadow:0 4px 12px rgba(0,0,0,.15);
+    }
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:24px;
+      margin:0;padding:0;
+    }
+    nav a{
+      text-decoration:none;
+      font-size:.95rem;
+      color:var(--text);
+      opacity:.8;
+    }
+    nav a:hover{opacity:1}
+
+    header{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      padding:120px 24px 80px;
+      position:relative;
+      color:#fff;
+      overflow:hidden;
+    }
+    header::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:url('https://i.imgur.com/BIszGIw.jpg') center/cover no-repeat;
+      z-index:0;
+    }
+    header::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(120deg,rgba(90,63,163,.85),rgba(90,63,163,.65));
+      z-index:1;
+    }
+    .hero{
+      max-width:1100px;
+      margin:auto;
+      position:relative;
+      z-index:2;
+    }
+    .hero h1{
+      font-size:clamp(2.5rem,6vw,4rem);
+      margin:0;
+      line-height:1.1;
+    }
+    .hero p{
+      max-width:560px;
+      font-size:1.15rem;
+      opacity:.95;
+      margin-top:20px;
+    }
+
+    section{
+      max-width:1100px;
+      margin:0 auto;
+      padding:100px 24px;
+    }
+    section h2{
+      font-size:2.1rem;
+      margin:0 0 24px;
+      color:var(--primary);
+    }
+    section p{max-width:720px;font-size:1.05rem;color:var(--muted)}
+
+    .split{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:60px;
+      align-items:center;
+    }
+    .img{
+      width:100%;
+      border-radius:22px;
+      box-shadow:0 30px 60px rgba(0,0,0,.15);
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:32px;
+    }
+    .card{
+      background:var(--soft);
+      padding:32px;
+      border-radius:24px;
+    }
+    .card h3{margin-top:0;color:var(--primary)}
+    .icon{
+      width:52px;height:52px;
+      border-radius:50%;
+      background:#ede9fe;
+      display:flex;align-items:center;justify-content:center;
+      color:var(--primary);
+      font-size:22px;
+      margin-bottom:16px;
+    }
+
+    ul{padding-left:20px;font-size:1.05rem;color:var(--muted)}
+
+    .quote{
+      background:var(--soft);
+      text-align:center;
+    }
+    .quote p{font-style:italic;margin:12px auto;max-width:700px}
+
+    .cta{
+      background:linear-gradient(135deg,var(--primary),#3d2a77);
+      color:#fff;
+      text-align:center;
+    }
+    .cta h2{color:#fff}
+    .cta p{color:#f1f1f1}
+
+    footer{
+      background:#0f0f14;
+      color:#d1d5db;
+      text-align:center;
+      padding:80px 24px;
+    }
+
+    @media(max-width:768px){
+      nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <img src="https://i.imgur.com/BYg9F7N.jpg" alt="Logo GADI">
+    <span>GADI A.C.</span>
+  </div>
+  <ul>
+    <li><a href="#quienes">Quiénes somos</a></li>
+    <li><a href="#mision">Misión</a></li>
+    <li><a href="#programas">Programas</a></li>
+    <li><a href="#ayuda">Ayudar</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<header>
+  <div class="hero">
+    <h1>Impulsamos una vida<br>independiente y digna</h1>
+    <p>
+      GADI A.C. es una comunidad de profesionistas y familias dedicada al desarrollo integral de niñas, niños y jóvenes con Síndrome de Down.
+    </p>
+  </div>
+</header>
+
+<section id="quienes">
+  <h2>Quiénes somos</h2>
+  <div class="split">
+    <p>
+      Somos un grupo de profesionistas con más de diez años de experiencia trabajando con niñas, niños y adolescentes con Síndrome de Down.
+      Contamos con asesores externos y con el apoyo de madres y padres de familia comprometidos con nuestro proyecto.
+    </p>
+    <img class="img" src="https://i.imgur.com/wYnVQmc.jpg" alt="Comunidad GADI">
+  </div>
+</section>
+
+<section id="mision">
+  <h2>Nuestra misión</h2>
+  <div class="split">
+    <img class="img" src="https://i.imgur.com/w7yA3G7.jpg" alt="Nuestra misión GADI">
+    <p>
+      Ofrecer todas las alternativas a nuestro alcance para apoyar e impulsar el desarrollo de nuestras niñas, niños y jóvenes,
+      formando un gran equipo entre familiares, amigos y profesionistas que les permita una vida independiente y productiva.
+    </p>
+  </div>
+</section>
+
+<section id="programas">
+  <h2>Programas</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🎓</div>
+      <h3>Escuela – Taller</h3>
+      <p><strong>Estimulación temprana:</strong> atención desde los primeros meses de vida para fortalecer habilidades motoras, cognitivas y sensoriales.</p>
+      <p><strong>Educación personalizada:</strong> acompañamiento educativo adaptado a las capacidades y ritmo de cada niño y joven.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🧩</div>
+      <h3>Formación para la Vida Independiente</h3>
+      <p>
+        Desarrollo de habilidades sociales, laborales y de autonomía personal que permitan una integración activa y digna en la sociedad.
+      </p>
+    </div>
+    <div class="card">
+      <div class="icon">🏠</div>
+      <h3>Vivienda Asistida</h3>
+      <p>
+        Espacios seguros y adecuados donde los participantes practican una vida independiente con acompañamiento profesional y humano.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--soft)">
+  <div class="split">
+    <div>
+      <h2>Nuestra Misión</h2>
+      <p>
+        Nuestra misión es ofrecer todas las alternativas a nuestro alcance para apoyar e impulsar el desarrollo integral de niñas, niños y jóvenes con Síndrome de Down.
+        Trabajamos en equipo con familias, amigos y profesionistas para construir oportunidades reales de vida independiente y productiva.
+      </p>
+    </div>
+    <div>
+      <h2>Nuestra Visión</h2>
+      <p>
+        Ser una organización líder en inclusión y desarrollo integral de personas con Síndrome de Down,
+        reconocida por la excelencia de sus programas educativos y de autonomía,
+        donde cada participante alcance su máximo potencial y sea valorado como miembro activo de la sociedad.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--soft)">
+  <h2 style="text-align:center">Nuestros Valores Fundamentales</h2>
+  <p style="text-align:center;max-width:700px;margin:0 auto 60px">
+    Los pilares que guían cada una de nuestras acciones y decisiones
+  </p>
+  <div class="cards">
+    <div class="card" style="background:#ffffff">
+      <div class="icon">🤝</div>
+      <h3>Compromiso</h3>
+      <p>
+        Dedicación absoluta al bienestar y desarrollo de cada niño y joven que forma parte de nuestra comunidad.
+        Actuamos con responsabilidad, ética y entrega total.
+      </p>
+    </div>
+    <div class="card" style="background:#ffffff">
+      <div class="icon">⏱️</div>
+      <h3>Constancia</h3>
+      <p>
+        Trabajo continuo y perseverante para alcanzar objetivos de desarrollo significativos.
+        Creemos que la constancia es clave para lograr cambios reales y duraderos.
+      </p>
+    </div>
+    <div class="card" style="background:#ffffff">
+      <div class="icon">💜</div>
+      <h3>Cariño</h3>
+      <p>
+        Amor, respeto y empatía en cada interacción.
+        Creamos un ambiente cálido y seguro donde cada persona se siente valorada y aceptada.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div>
+      <h2>Más de 10 años de experiencia</h2>
+      <p>
+        Durante más de una década hemos trabajado de manera constante para ofrecer programas de calidad
+        que promuevan el desarrollo integral de niñas, niños y jóvenes con Síndrome de Down.
+      </p>
+      <p>
+        Nuestro enfoque se basa en la estimulación temprana, la educación personalizada y el fortalecimiento
+        de habilidades para la vida independiente, siempre con el acompañamiento de profesionales capacitados
+        y el compromiso activo de las familias.
+      </p>
+      <div class="cards" style="margin-top:40px">
+        <div class="card">
+          <div class="icon">📅</div>
+          <h3>10+</h3>
+          <p>Años de experiencia</p>
+        </div>
+        <div class="card">
+          <div class="icon">👨‍👩‍👧‍👦</div>
+          <h3>100+</h3>
+          <p>Familias apoyadas</p>
+        </div>
+      </div>
+    </div>
+    <img class="img" src="https://i.imgur.com/gzSzwVt.jpg" alt="10 años de experiencia GADI" loading="lazy" style="display:block">
+  </div>
+</section>
+
+<section class="quote">
+  <p>"No cabe duda: de niño, a mí me seguía el sol…"</p>
+  <strong>Alfonso Reyes</strong>
+</section>
+
+<section id="ayuda" class="cta" style="padding:120px 24px">
+  <div style="max-width:800px;margin:auto;text-align:center">
+    <h2>¿Cómo puedes sumar tu apoyo?</h2>
+    <p>
+      En GADI creemos en la colaboración como motor de cambio. Existen diversas formas de participar y fortalecer
+      nuestros programas, ya sea a través de tu tiempo, conocimientos o apoyo institucional.
+      Cada contribución ayuda a seguir construyendo oportunidades reales de desarrollo e inclusión.
+    </p>
+  </div>
+</section>
+
+<footer id="contacto">
+  <p>Calle Hortencia No. 6, Col. Rancho Cortés</p>
+  <p>Tel. 01 (777) 145 25 65</p>
+  <p>gadi_ocotepec@hotmail.com</p>
+  <p style="margin-top:30px;opacity:.6">© GADI A.C.</p>
+</footer>
+
+</body>
+</html>
